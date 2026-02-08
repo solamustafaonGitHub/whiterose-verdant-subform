@@ -1,5 +1,5 @@
 import "../../../styles/a4.css";
-import "../../../styles/termsFaQ.css";
+import "../../../styles/termsFAQ.css";
 
 import PageFooter from "./PageFooter";
 import { faqData } from "../../../data/faqData";
