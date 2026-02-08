@@ -1,0 +1,80 @@
+.document-wrapper {
+  background: #e5e5e5;
+  padding: 40px 0;
+}
+
+.cover {
+  display: flex;
+  flex-direction: column;
+}
+
+.cover-image {
+  flex: 1;                 /* ← THIS makes it stretch */
+  margin: 30px 40px;
+}
+
+.cover-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+
+/* Title */
+.cover-title {
+  text-align: center;
+  font-size: 42px;
+  font-weight: 700;
+  color: #0a1f5c;
+  margin-top: 40px;
+  letter-spacing: 2px;
+}
+
+/* Image section */
+.cover-image {
+  margin: 30px 40px;
+  flex: 1;
+  position: relative;
+}
+
+.cover-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border: 4px solid #0a1f5c;
+}
+
+.cover-caption {
+  position: absolute;
+  bottom: 15px;
+  width: 100%;
+  text-align: center;
+  color: white;
+  font-size: 14px;
+  letter-spacing: 2px;
+}
+
+/* Footer */
+.cover-footer {
+  background: #0a1f5c;
+  color: white;
+  padding: 40px 20px;
+  text-align: center;
+}
+
+.logo-box img {
+  width: 140px;
+  margin-bottom: 10px;
+}
+
+.logo-box p {
+  font-weight: 600;
+  letter-spacing: 1px;
+}
+
+.location {
+  margin-top: 20px;
+  font-size: 14px;
+  letter-spacing: 1px;
+}
+

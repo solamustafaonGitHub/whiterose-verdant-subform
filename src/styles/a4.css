@@ -1,0 +1,33 @@
+* {
+  box-sizing: border-box;
+}
+
+.a4-page {
+  font-family: "Montserrat", Arial, sans-serif;
+  width: 794px;
+  height: 1123px;
+  min-height: 1123px;   /* ← THIS fixes visual shrink */
+  margin: 40px auto;
+  background: white;
+  position: relative;
+  box-shadow: 0 10px 40px rgba(0,0,0,0.15);
+  overflow: hidden;
+}
+
+
+.page-footer {
+  position: absolute;
+  bottom: 20px;
+  left: 0;
+  width: 100%;
+  text-align: center;
+  font-size: 11px;
+  color: #444;
+}
+.footer-meta {
+  margin-bottom: 4px;
+}
+.footer-page {
+  font-size: 10px;
+  letter-spacing: 1px;
+}

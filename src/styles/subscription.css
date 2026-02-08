@@ -1,0 +1,105 @@
+/* =========================
+   PAGE WRAPPER
+========================= */
+.document-wrapper {
+  background: #e5e5e5;
+  padding: 25px 0;
+}
+
+.subscription-page,
+.personal-info-page {
+  padding: 40px;
+  font-size: 13px;
+  position: relative;
+}
+
+
+/* =========================
+   SECTION TITLES
+========================= */
+.section-title {
+  margin: 22px 0 6px;
+}
+.section-title + .option-grid {
+  margin-bottom: 25px;
+}
+
+
+/* =========================
+   OPTION GRID (FORCED FIX)
+========================= */
+.option-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px 20px;
+}
+.option-item {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 13px;
+  line-height: 1.3;
+  white-space: nowrap;
+}
+.option-item input {
+  margin: 0;
+  padding: 0;
+  width: 14px;
+  height: 14px;
+  flex-shrink: 0;
+  pointer-events: auto !important;
+}
+.option-item label {
+  cursor: pointer;
+  display: inline;
+}
+
+
+/* =========================
+   INLINE TEXT INPUTS
+========================= */
+.inline-text-input,
+.subscription-page input[type="text"] {
+  width: 100%;
+  height: 32px;
+  font-size: 13px;
+  padding: 4px 6px;
+  border: 1px solid #000;
+  box-sizing: border-box;
+}
+.inline-text-input-purpose {
+  width: 715px;
+}
+
+
+/* =========================
+   PRICE SUMMARY
+========================= */
+.price-box {
+  margin: 6px 0 18px;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+
+/* =========================
+   FOOTER (A4 SAFE)
+========================= */
+.page-footer {
+  position: absolute;
+  bottom: 20px;
+  left: 0;
+  width: 100%;
+  text-align: center;
+  font-size: 11px;
+  color: #444;
+}
+
+.footer-meta {
+  margin-bottom: 4px;
+}
+
+.footer-page {
+  font-size: 10px;
+  letter-spacing: 1px;
+}

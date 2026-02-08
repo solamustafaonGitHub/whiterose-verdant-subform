@@ -1,0 +1,130 @@
+/* ======================
+   DECLARATION TEXT
+====================== */
+.declaration-title {
+  margin-bottom: 24px;
+}
+
+.declaration-text {
+  font-size: 13px;
+  line-height: 1.6;
+  margin-bottom: 18px;
+  text-align: justify;
+}
+
+/* ======================
+   SIGNATURE SECTION
+====================== */
+.declaration-signature {
+  margin-top: 40px;
+  display: flex;
+  flex-direction: column;
+  gap: 22px;
+}
+
+.signature-row label {
+  display: flex;
+  flex-direction: column;
+  font-weight: normal;
+}
+
+/* INLINE SIGNATURE + DATE */
+.signature-row-inline {
+  display: flex;
+  align-items: flex-end;
+  gap: 30px;
+}
+
+.signature-line-block {
+  flex: 2;
+  display: flex;
+  flex-direction: column;
+  font-size: 13px;
+}
+
+.signature-line {
+  margin-top: 14px;
+  border-bottom: 1px solid #000;
+  height: 24px;
+}
+
+.signature-date {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+.signature-date input {
+  margin-top: 6px;
+  height: 34px;
+  border: 1px solid #000;
+}
+
+
+/* ======================
+CONFIRMATION – HARD LEFT
+====================== */
+.declaration-confirmation {
+  margin-top: 25px;
+  font-size: 12px;
+  text-align: left;          /* 🔑 hard left anchor */
+}
+
+/* Checkbox + text row */
+.confirmation-inline {
+  display: inline;             /* 🔑 NOT inline-flex */
+  align-items: flex-start;   /* checkbox aligns with first text line */
+  gap: 1px;
+  width: 250px;               /* 🔑 full-width anchor */
+  margin-left: 10px;
+}
+
+/* Checkbox */
+.confirmation-inline input {
+  margin-top: 2px;           /* optical alignment */
+  flex-shrink: 0;
+}
+
+/* Text */
+.confirmation-inline span {
+  display: inline;
+  line-height: 1.4;
+}
+
+/* Helper & error messages */
+.confirmation-hint {
+  margin-top: 6px;
+  font-size: 11px;
+  color: #666;
+}
+
+.confirmation-error {
+  margin-top: 6px;
+  font-size: 11px;
+  color: #b00020;
+}
+
+
+/* ======================
+   COMPANY USE ONLY BOX
+====================== */
+.company-use-only {
+  margin-top: 60px;
+  padding: 20px 18px;
+  border: 2px solid #000;
+}
+
+.company-title {
+  font-weight: bold;
+  font-size: 14px;
+  margin-bottom: 18px;
+}
+
+
+/* ======================
+   ERROR HIGHLIGHT
+====================== */
+.declaration-error {
+  outline: 2px solid #b00020;
+  outline-offset: -6px;
+}

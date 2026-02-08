@@ -1,0 +1,275 @@
+.document-wrapper {
+  background: #e5e5e5;
+  padding: 40px 0;
+}
+
+.personal-info-page {
+  padding: 40px;
+  font-size: 13px;
+}
+
+.welcome-text h2 {
+  font-size: 18px;
+  margin-bottom: 10px;
+  text-align: center;
+}
+.welcome-paragraph {
+  text-align: center;
+  max-width: 600px;   /* THIS keeps it readable */
+  margin: 0 auto 16px auto;
+  line-height: 1.5;
+}
+.note {
+  font-weight: 600;
+  margin-top: 10px;
+  text-align: center;
+}
+
+
+.section-block {
+  margin-bottom: 20px;
+}
+.section-title {
+  margin: 25px 0;
+  text-align: center;
+  font-weight: 1000;
+  border: 1px solid #999;
+  padding: 6px 0;
+}
+.info-grid {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 20px;
+  align-items: start;
+}
+
+/* GLOBAL label rule (keep this) */
+label {
+  display: flex;
+  flex-direction: column;
+}
+
+.inline-radio {
+  display: inline-flex;
+  flex-direction: row; /* 🔑 override */
+  align-items: center;
+}
+
+input,textarea {
+  padding: 6px 8px;
+  border: 1px solid #999;
+  font-size: 13px;
+  width: 95%;
+}
+
+
+.form-row-2 {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+  margin-bottom: 8px; /* ⬅ reduce this */
+}
+.form-row-3 {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 24px;
+  margin-bottom: 14px;
+  align-items: start;
+}
+.form-fields input,
+.form-fields textarea {
+  width: 100%;
+}
+.form-row-email {
+  margin-bottom: 6px; /* reduce space below Email */
+}
+
+
+.passport-box {
+  border: 1px solid #999;
+  height: 180px;
+  padding: 10px;
+  text-align: center;
+}
+.passport-preview img {
+  max-width: 100%;
+  max-height: 140px;
+  object-fit: cover;
+  border: 1px solid #ccc;
+}
+.passport-preview button {
+  margin-top: 6px;
+  font-size: 12px;
+}
+.passport-error {
+  color: #b00020;
+  font-size: 12px;
+  margin-top: 6px;
+}
+.passport-preview img {
+  max-width: 100%;
+  max-height: 140px;
+  object-fit: cover;
+  border: 1px solid #ccc;
+}
+.passport-box {
+  border: 1px solid #999;
+  height: 180px;
+  text-align: center;
+  padding: 10px;
+}
+
+
+.inline-radio-line {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;        /* wraps safely on small widths */
+  gap: 12px;              /* controls spacing between items */
+  font-size: 13px;
+  margin-top: 6px;
+}
+.inline-label {
+  font-weight: 600;
+  margin-right: 4px;
+}
+.inline-radio {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  white-space: nowrap;     /* 🔑 prevents “Self-Employed” wrapping */
+}
+.inline-radio input[type="radio"] {
+  margin: 0;                /* remove browser default */
+  vertical-align: middle;
+  transform: scale(0.9);    /* optional: slightly smaller */
+}
+.inline-spacer {
+  width: 24px;            /* space between Gender & Marital sections */
+}
+.inline-options {
+  display: flex;
+  gap: 30px;
+  margin: 15px 0;
+}
+.two-col {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+  width: 730px;
+}
+.inline-radio-line {
+  margin-bottom: 10px; /* controls space before the next line */
+}
+
+
+
+.inline-field-line {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  margin-top: 6px;
+}
+
+.inline-field {
+  display: inline-flex;
+  flex-direction: row !important;
+  align-items: center;
+  gap: 6px;
+  white-space: nowrap;
+}
+/* Standard column width (matches form-row-2 columns) */
+.inline-field input,
+.inline-field select {
+  width: 240px;
+  height: 28px;
+}
+.inline-label {
+  font-weight: 400;
+  font-size: 13px;
+}
+.inline-spacer {
+  width: 24px;            /* SAME spacer used in Gender/Marital row */
+}
+/* Breakout field: takes full row when wrapped */
+.breakout-field {
+  flex-basis: 100%;          /* forces new line */
+  justify-content: flex-start;
+  margin-left: 0;            /* cancels any spacing illusion */
+  margin-bottom: 7px;
+  width: 240px;
+}
+.breakout-field input {
+  width: 230px; /* same as First Name */
+}
+.breakout-field {
+  flex-basis: 100%;
+  justify-content: flex-start;
+}
+
+
+.form-row-block {
+  margin-top: 14px; /* ← same “usual margin” as other rows */
+}
+.form-row-profession {
+  display: grid;
+  grid-template-columns: 220px 1fr; /* 🔑 Profession fixed, Employer flexible */
+  gap: 20px;
+  margin-bottom: 10px;
+}
+.form-row-profession input {
+  width: 100%;
+}
+.form-row-residential-address {
+  margin-bottom: 10px;
+  width: 750px;
+}
+.form-row-employer-address {
+  margin-bottom: 10px;
+  width: 750px;
+}
+
+.contact-method-row {
+  margin-top: 14px;
+}
+.sector-method-row {
+  display: flex;           /* inline-flex not needed */
+  align-items: center;
+  gap: 9px;
+  flex-wrap: nowrap;       /* 🔑 force single line */
+  white-space: nowrap;     /* 🔑 prevent text wrapping */
+}
+
+.section-title-occupation {
+  margin-top: 30px;  
+  margin-bottom: 12px;
+  text-align: center;
+  font-weight: 1000;
+  border: 1px solid #999;
+  padding: 6px 0;
+  letter-spacing: 1px;
+}
+.section-title-occupation span {
+  display: inline-block;
+  letter-spacing: 1px;
+}
+
+/* =========================
+FOOTER
+========================= */
+.page-footer {
+  position: absolute;
+  bottom: 20px;
+  left: 0;
+  width: 100%;
+  text-align: center;
+  font-size: 11px;
+  color: #444;
+}
+.footer-meta {
+  margin-bottom: 4px;
+}
+.footer-page {
+  font-size: 10px;
+  letter-spacing: 1px;
+}
